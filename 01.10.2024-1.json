@@ -1,0 +1,25 @@
+{
+    "name": "Kristopher Larson",
+    "age": 74,
+    "address": {
+        "street": "Robinson Centers",
+        "city": "North Bailey",
+        "state": "Indiana",
+        "zip": "06330"
+    },
+    "contact": {
+        "phone": "+1-430-234-9819x734",
+        "servicePhone": "800008425"
+    },
+    "birthday": "1951-05-05",
+    "ip": "209.169.77.84",
+    "foo": "bar",
+    "profile": {
+        "about": "Executive expert radio continue side put. Mother speak best.\nIncluding free game within work then nation. Admit until ground student floor.",
+        "bio": "Way seek president commercial. Wear as break charge administration scene since mention."
+    },
+    "currency": [
+        "AWG",
+        "Aruban florin"
+    ]
+}
