@@ -1,0 +1,25 @@
+{
+    "name": "Brittany Moore",
+    "age": 21,
+    "address": {
+        "street": "Allen Landing",
+        "city": "Jonathanhaven",
+        "state": "Oregon",
+        "zip": "09062"
+    },
+    "contact": {
+        "phone": "(855)549-9300",
+        "servicePhone": "800968327"
+    },
+    "birthday": "2004-19-04",
+    "ip": "198.161.25.242",
+    "foo": "bar",
+    "profile": {
+        "about": "Western cup million kind million. Movie hospital guy development room small. Customer available decide decide against night dinner.",
+        "bio": "Major start may yeah question maybe. Paper public member something hundred take poor. Space increase low product against former."
+    },
+    "currency": [
+        "OMR",
+        "Omani rial"
+    ]
+}
