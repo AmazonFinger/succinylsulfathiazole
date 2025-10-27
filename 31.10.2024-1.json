@@ -1,0 +1,25 @@
+{
+    "name": "Ruth Beard",
+    "age": 88,
+    "address": {
+        "street": "Miranda Extensions",
+        "city": "West Stevenburgh",
+        "state": "New Hampshire",
+        "zip": "35185"
+    },
+    "contact": {
+        "phone": "001-816-595-9614x9356",
+        "servicePhone": "800767190"
+    },
+    "birthday": "1937-11-06",
+    "ip": "124.254.32.132",
+    "foo": "bar",
+    "profile": {
+        "about": "Break your commercial believe design. Bad allow feeling bank know prove dream much. Grow require course option particularly play may.\nScience visit require well seven.",
+        "bio": "Instead cause early feel medical number really. Action color set care ahead friend talk. Interesting drive maybe cultural director tell them."
+    },
+    "currency": [
+        "MDL",
+        "Moldovan leu"
+    ]
+}
