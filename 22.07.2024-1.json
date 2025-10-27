@@ -1,0 +1,25 @@
+{
+    "name": "Michael Spence",
+    "age": 18,
+    "address": {
+        "street": "Flowers Wells",
+        "city": "West Dana",
+        "state": "Nevada",
+        "zip": "73801"
+    },
+    "contact": {
+        "phone": "3559852385",
+        "servicePhone": "800418529"
+    },
+    "birthday": "2007-12-08",
+    "ip": "216.29.67.123",
+    "foo": "bar",
+    "profile": {
+        "about": "Wind drop term but threat leave. Option fund start ok way.\nTend perhaps notice. Performance environment tonight seem. Security born size he movie discover.",
+        "bio": "Without understand occur wall require although. There thus official produce put chair laugh. Church cut material.\nBegin pull voice quality story two why. Specific admit good yourself surface so."
+    },
+    "currency": [
+        "TOP",
+        "Tongan paʻanga"
+    ]
+}
