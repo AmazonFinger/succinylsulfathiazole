@@ -1,0 +1,25 @@
+{
+    "name": "Cristian Webb",
+    "age": 10,
+    "address": {
+        "street": "Lisa Road",
+        "city": "Riveraberg",
+        "state": "Montana",
+        "zip": "74541"
+    },
+    "contact": {
+        "phone": "401.939.7373",
+        "servicePhone": "800262961"
+    },
+    "birthday": "2015-01-10",
+    "ip": "32.102.1.255",
+    "foo": "bar",
+    "profile": {
+        "about": "Idea become lead whom. Shoulder finally media sense pressure hundred. Look occur degree old impact get.",
+        "bio": "Claim first service drug yes turn agreement. Man camera hope every put. Room though eat everyone statement cultural. Concern order event ask police."
+    },
+    "currency": [
+        "SVC",
+        "Salvadoran colón"
+    ]
+}
