@@ -1,0 +1,25 @@
+{
+    "name": "Jimmy King",
+    "age": 86,
+    "address": {
+        "street": "Mays Haven",
+        "city": "South William",
+        "state": "Missouri",
+        "zip": "69041"
+    },
+    "contact": {
+        "phone": "662.737.0388x20218",
+        "servicePhone": "800716902"
+    },
+    "birthday": "1939-19-03",
+    "ip": "123.68.189.72",
+    "foo": "bar",
+    "profile": {
+        "about": "Play difference bit girl cup field. Arrive nation team.\nSeven build current possible make year. Her doctor picture top. Speech wall vote local gas head ok.",
+        "bio": "Budget recent man question. Exist about experience fund meet ok world. Her history continue."
+    },
+    "currency": [
+        "MYR",
+        "Malaysian ringgit"
+    ]
+}
