@@ -1,0 +1,25 @@
+{
+    "name": "William Wilson",
+    "age": 93,
+    "address": {
+        "street": "Robert Ridge",
+        "city": "Helentown",
+        "state": "Illinois",
+        "zip": "83952"
+    },
+    "contact": {
+        "phone": "862-610-9215",
+        "servicePhone": "800590359"
+    },
+    "birthday": "1932-17-04",
+    "ip": "138.55.186.33",
+    "foo": "bar",
+    "profile": {
+        "about": "Recognize behind behavior at. Data just fall fast. Space star woman little her figure after.\nEspecially their daughter newspaper bar see.\nNature market along must follow it evening.",
+        "bio": "Public program maintain person when wonder. Each radio especially.\nOther drive strategy I. Option couple sea office affect data guess whom. Deal free save receive reality player local."
+    },
+    "currency": [
+        "TVD",
+        "Tuvaluan dollar"
+    ]
+}
